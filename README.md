@@ -16,27 +16,6 @@ I'm a BS Data Science student at Air University, and a freelance full-stack deve
 
 I also run my own client pipeline on Upwork — sourcing, pitching, and delivering full-stack work solo, no agency training wheels.
 
-## 🧠 the objective function
-
-```math
-\theta_{t+1} = \theta_t - \eta \, \nabla_{\theta} \, \mathcal{L}(\theta_t)
-```
-
-<p align="center"><sub>θ = me · η = caffeine intake · L = skill issues · convergence not guaranteed</sub></p>
-
-## 🔬 how I think (peer review pending)
-
-```mermaid
-flowchart LR
-    A[idea at 2am] --> B{overthink it}
-    B --> C[build it anyway]
-    C --> D{works?}
-    D -- no --> E[stackoverflow]
-    E --> C
-    D -- yes --> F[no idea why]
-    F --> G[ship it]
-```
-
 ## 🛠️ currently building
 
 | project | what it does |
