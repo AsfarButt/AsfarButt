@@ -4,7 +4,9 @@
 
 <p align="center"><i>certified survivor of 2 semesters of Data Science. running on caffeine and stackoverflow muscle memory.</i></p>
 
-<br>
+<p align="center">
+  <img src="assets/gradient-descent.svg" alt="Gradient descent animation" />
+</p>
 
 ## 👋 who is this guy ?
 
@@ -14,7 +16,26 @@ I'm a BS Data Science student at Air University, and a freelance full-stack deve
 
 I also run my own client pipeline on Upwork — sourcing, pitching, and delivering full-stack work solo, no agency training wheels.
 
-<br>
+## 🧠 the objective function
+
+```math
+\theta_{t+1} = \theta_t - \eta \, \nabla_{\theta} \, \mathcal{L}(\theta_t)
+```
+
+<p align="center"><sub>θ = me · η = caffeine intake · L = skill issues · convergence not guaranteed</sub></p>
+
+## 🔬 how I think (peer review pending)
+
+```mermaid
+flowchart LR
+    A[idea at 2am] --> B{overthink it}
+    B --> C[build it anyway]
+    C --> D{works?}
+    D -- no --> E[stackoverflow]
+    E --> C
+    D -- yes --> F[no idea why]
+    F --> G[ship it]
+```
 
 ## 🛠️ currently building
 
@@ -25,22 +46,13 @@ I also run my own client pipeline on Upwork — sourcing, pitching, and deliveri
 | **Nubia Mining Website** | Full client site for a mining company, built end to end. |
 | **Tetris Game** | The classic — rotation, line clears, gravity, all of it. |
 
-<br>
-
 ## 🧰 stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,react,nodejs,express,postgres,langchain,groq&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=py,react,nodejs,express,postgres,langchain,groq&theme=dark" alt="Tech stack icons" />
 </p>
 
 Data science fundamentals, full-stack web, and applied Gen AI — one stack, three lanes.
-
-<br>
-
-<!--
-  This replaces everything from "## 📊 Stats" through "## 📊 contributions"
-  in your existing README. Everything above the stack section stays exactly as-is.
--->
 
 ## 📊 GitHub Stats
 
@@ -50,21 +62,18 @@ Data science fundamentals, full-stack web, and applied Gen AI — one stack, thr
 
 <sub>Updates automatically every 6 hours via GitHub Actions — real repo, star, follower and contribution data, no static snapshots.</sub>
 
-<br>
+## 🐍 contributions (being consumed)
 
-<!--
-## 📊 contributions
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AsfarButt/AsfarButt/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AsfarButt/AsfarButt/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AsfarButt/AsfarButt/output/github-contribution-grid-snake.svg">
 </picture>
--->
 
 ## 📬 reach me
 
 <p align="left">
-  <a href="mailto:asfarbutt69@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/asfar-butt-b7385a385/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.upwork.com/freelancers/~016e4d2299c76f798a"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/></a>
+  <a href="mailto:asfarbutt69@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/asfar-butt-b7385a385/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/~016e4d2299c76f798a"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
 </p>
