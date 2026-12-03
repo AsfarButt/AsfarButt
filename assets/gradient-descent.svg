@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" role="img" aria-label="A point rolling down a loss curve">
+  <rect width="680" height="260" rx="12" fill="#0d1117"/>
+  <path d="M50 30V220H640" fill="none" stroke="#30363d"/>
+  <path d="M50 77H640M50 125H640M50 172H640" stroke="#30363d" stroke-dasharray="3 6"/>
+  <path d="M60 50C150 60 200 200 330 200S520 130 620 60" fill="none" stroke="#6C63FF" stroke-width="3" stroke-linecap="round"/>
+  <circle r="8" fill="#ffffff">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M60 50C150 60 200 200 330 200" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.8;1"/>
+  </circle>
+  <g font-family="Consolas, Menlo, monospace" font-size="13" fill="#8b949e">
+    <text x="62" y="24">loss(skill_issues)</text>
+    <text x="638" y="242" text-anchor="end">epochs (semesters)</text>
+    <text x="330" y="226" text-anchor="middle">local minimum. probably.</text>
+  </g>
+</svg>
